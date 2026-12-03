@@ -2,6 +2,10 @@
 
 # Laravel Rust SendGrid
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sendgrid/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-sendgrid/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-sendgrid/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-sendgrid?style=flat-square)](LICENSE.md)
+
 SendGrid v3 API client for [Laravel for Rust](https://laravel.com/rust): send mail (plain, HTML or dynamic templates), marketing contacts and campaigns, stats, bounces, spam reports and email validation. Built on the framework's HTTP client — `laravel::http::client::fake()` works in your tests.
 
 Rust port of [jeffersongoncalves/laravel-sendgrid](https://github.com/jeffersongoncalves/laravel-sendgrid).
