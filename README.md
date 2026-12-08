@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-sendgrid](https://github.com/jeffersong
 
 ```toml
 [dependencies]
-laravel-rust-sendgrid = "0.2"
+jeffersongoncalves-laravel-rust-sendgrid = "0.2"
 ```
 
 ```rust

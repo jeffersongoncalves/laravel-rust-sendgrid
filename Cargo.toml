@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-sendgrid"
+name = "jeffersongoncalves-laravel-rust-sendgrid"
 version = "0.2.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "SendGrid v3 API client (mail, templates, contacts, campaigns, sup
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-sendgrid"
 keywords = ["laravel", "sendgrid", "email", "api-client"]
+
+[lib]
+name = "laravel_rust_sendgrid"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }
