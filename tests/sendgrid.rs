@@ -118,8 +118,10 @@ async fn errors_carry_the_first_message_and_body() {
 
 #[tokio::test]
 async fn provider_reads_the_environment() {
-    let mut env = Env::default();
-    env.set(vec![("SENDGRID_FROM_EMAIL".into(), "env@acme.test".into())]);
+    let env = Env::from_iter::<Vec<(String, String)>>(vec![(
+        "SENDGRID_FROM_EMAIL".into(),
+        "env@acme.test".into(),
+    )]);
     let app = Application::configure()
         .replace_env(env)
         .with_providers(|providers| {
